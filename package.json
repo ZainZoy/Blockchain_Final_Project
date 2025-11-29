@@ -1,0 +1,21 @@
+{
+  "name": "de-auto-website",
+  "version": "1.0.0",
+  "description": "Car NFT Marketplace",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "nft",
+    "blockchain",
+    "cars",
+    "marketplace"
+  ],
+  "author": "De-Auto Team",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
